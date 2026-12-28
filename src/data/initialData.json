@@ -56,34 +56,31 @@
       "day": 3,
       "date": "2/25（四）",
       "items": [
-        { "id": "d3-1", "time": "09:30–10:00", "title": "前往 Wattana Panich", "note": "離捷運站稍遠，建議直接叫 Grab／Bolt 至門口", "spotIds": [], "done": false },
-        { "id": "d3-2", "time": "10:00–10:45", "title": "吃牛肉麵", "note": "Wattana Panich 老滷牛肉麵（建議點小份留胃）", "spotIds": [], "done": false },
-        { "id": "d3-3", "time": "10:45–11:30", "title": "Donki（唐吉訶德）", "note": "步行約 7–10 分鐘吹冷氣逛街消化", "spotIds": [], "done": false },
-        { "id": "d3-4", "time": "11:30–12:30", "title": "Here Hai 蟹肉炒飯", "note": "同條路順路用餐", "spotIds": [], "done": false },
-        { "id": "d3-5", "time": "12:30–13:15", "title": "前往 EMSPHERE", "note": "可從 Donki 搭接駁車至 BTS Ekkamai 或直接叫車", "spotIds": [], "done": false },
-        { "id": "d3-6", "time": "13:15–16:00", "title": "EMSPHERE 逛街 ＆ 海南雞飯", "note": "若吃旁邊「興興海南雞飯」，16:00 才開攤可逛完後吃", "spotIds": [], "done": false },
-        { "id": "d3-7", "time": "16:00–16:30", "title": "前往 Siam", "note": "BTS Phrom Phong 搭淺綠線直達 Siam 站", "spotIds": [], "done": false },
-        { "id": "d3-8", "time": "16:30–17:30", "title": "Siam 逛街", "note": "Siam Square（sim 街）或步行逛 MBK", "spotIds": [], "done": false },
-        { "id": "d3-9", "time": "17:30–18:30", "title": "天橋拍照", "note": "先拍機位 9（圓環天橋夕陽），18:15 後天黑再拍機位 2（Siam Discovery 天橋）", "spotIds": [9, 2], "done": false },
-        { "id": "d3-10", "time": "18:30–20:00", "title": "班塔通路美食街", "note": "Elvis Suki／HAAB／牛奶小子（外帶免排）；三燕粥 20:00 打烊，記得先買並交代去胡椒", "spotIds": [], "done": false },
-        { "id": "d3-11", "time": "20:30", "title": "回到飯店", "note": "由 MRT Sam Yan 藍線直達回 Sukhumvit 站", "spotIds": [], "done": false }
+        { "id": "d3-1", "time": "09:30–09:50", "title": "前往 Here Hai", "note": "建議直接叫 Grab／Bolt 到門口，搶 10:00 開門第一輪。", "spotIds": [], "done": false },
+        { "id": "d3-2", "time": "10:00–10:45", "title": "吃蟹肉炒飯（Here Hai）", "note": "10:00 營業，僅收現金。", "spotIds": [], "done": false },
+        { "id": "d3-3", "time": "10:45–11:30", "title": "逛 DONKI MALL THONGLOR", "note": "就在隔壁，吹冷氣逛街消化。", "spotIds": [], "done": false },
+        { "id": "d3-4", "time": "11:30–12:15", "title": "吃牛肉麵（Wattana Panich）", "note": "步行約 7–10 分鐘，翻桌快，建議點小碗留胃空間。", "spotIds": [], "done": false },
+        { "id": "d3-5", "time": "12:15–12:45", "title": "前往中央世界購物商場", "note": "直接叫車前往最省力，避開正午大太陽走去車站。", "spotIds": [], "done": false },
+        { "id": "d3-6", "time": "12:45–16:45", "title": "逛中央世界購物商場＋吃 Shake Shack CentralWorld", "note": "停留 4 小時非常充裕；Shake Shack 位於商場 1 樓（10:00–22:00），適合當下午茶點心。", "spotIds": [], "done": false },
+        { "id": "d3-7", "time": "16:45–17:30", "title": "步行至暹羅區天橋", "note": "沿高架空橋步行前往，順路逛周邊。", "spotIds": [], "done": false },
+        { "id": "d3-8", "time": "17:30–18:30", "title": "天橋夕陽與藍調拍攝", "note": "先拍夕陽機位（機位 9），18:15 鎖定暹羅探索旁天橋拍藍調（機位 2）。", "spotIds": [9, 2], "done": false },
+        { "id": "d3-9", "time": "18:30–20:00", "title": "Banthat Thong Road 晚餐", "note": "班塔通美食街覓食，點餐記得交代不要辣（Mai Phet）。", "spotIds": [], "done": false },
+        { "id": "d3-10", "time": "20:30", "title": "返回飯店", "note": "搭 MRT 藍線直達回飯店休息。", "spotIds": [], "done": false }
       ]
     },
     {
       "day": 4,
       "date": "2/26（五）",
       "items": [
-        { "id": "d4-1", "time": "10:00–12:00", "title": "買伴手禮 ＆ 吃飯", "note": "飯店旁 Terminal 21 掃貨完先提回房間放", "spotIds": [], "done": false },
-        { "id": "d4-2", "time": "12:00–13:00", "title": "前往 Sanam Chai", "note": "MRT 藍線 9 站直達，出站步行 4 分鐘至泰興利", "spotIds": [], "done": false },
-        { "id": "d4-3", "time": "13:00–13:30", "title": "吃飯（泰興利）", "note": "週五開到 17:00，炒粿條記得交代不要辣（Mai Phet）", "spotIds": [], "done": false },
-        { "id": "d4-4", "time": "13:30–13:50", "title": "搭車至 Bang Phai 1 號出口", "note": "MRT 藍線續搭 3 站，出站步行約 10–15 分鐘", "spotIds": [], "done": false },
-        { "id": "d4-5", "time": "13:50–15:00", "title": "拍水門寺三連拍", "note": "順路依序拍機位 7（屋簷佛頭）→ 機位 5（造船廠巷弄）→ 機位 8（運河公路橋）", "spotIds": [7, 5, 8], "done": false },
-        { "id": "d4-6", "time": "15:00–16:00", "title": "前往並逛 ICONSIAM", "note": "公路橋旁叫車約 10–15 分鐘避暑（選配機位 1：可中途停醫院天橋快拍 10 分鐘）", "spotIds": [1], "done": false },
-        { "id": "d4-7", "time": "16:00–16:15", "title": "搭船前往黎明寺", "note": "建議 15:50 先到河濱碼頭買票候船", "spotIds": [], "done": false },
-        { "id": "d4-8", "time": "16:15–17:15", "title": "黎明寺（鄭王廟）入園", "note": "穿過膝長褲與有袖上衣免租圍布", "spotIds": [], "done": false },
-        { "id": "d4-9", "time": "17:15–19:00", "title": "對岸夕陽與夜景拍照", "note": "搭 5 銖渡輪至 Tha Tian Pier，先拍機位 3（18:15–18:45 藍調點燈），天黑後拍機位 6（紅招牌巷口）", "spotIds": [3, 6], "done": false },
-        { "id": "d4-10", "time": "19:00–19:30", "title": "返回飯店", "note": "MRT Sanam Chai 藍線直達回 Sukhumvit 站", "spotIds": [], "done": false },
-        { "id": "d4-11", "time": "20:00–22:00", "title": "喬德夜市", "note": "定位最新場地 Jodd Fairs Ratchada，MRT 藍線 3 站直達", "spotIds": [], "done": false }
+        { "id": "d4-1", "time": "10:00–12:15", "title": "逛 EMSPHERE", "note": "10:00 開門進場人較少，純逛商場。", "spotIds": [], "done": false },
+        { "id": "d4-2", "time": "12:15–12:45", "title": "吃興興海南雞飯", "note": "步行數分鐘即達（11:00 營業，只收現金）；怕熱可直接外帶。", "spotIds": [], "done": false },
+        { "id": "d4-3", "time": "12:45–13:20", "title": "回飯店放戰利品＋出發", "note": "距離飯店僅 1 站，放完戰利品（若外帶則吹冷氣吃完）再輕裝帶相機出門。", "spotIds": [], "done": false },
+        { "id": "d4-4", "time": "13:20–14:20", "title": "搭 MRT 至 Sanam Chai 吃午餐", "note": "MRT 藍線直達，出站步行 4 分鐘吃原訂午餐（週五開至 17:00，記得交代不辣）。", "spotIds": [], "done": false },
+        { "id": "d4-5", "time": "14:20–15:40", "title": "搭 MRT 至 Bang Phai 快拍水門寺", "note": "不坐咖啡廳，直接快拍機位 5（巷弄遠拍）＋機位 8（Bangkok Yai District Office 旁運河公路橋）。", "spotIds": [5, 8], "done": false },
+        { "id": "d4-6", "time": "15:40–17:00", "title": "移動至 Tha Tien Pier 周邊休息", "note": "從公路橋叫車或搭 MRT 回對岸，不進鄭王廟；找間河岸咖啡廳吹冷氣補血。", "spotIds": [], "done": false },
+        { "id": "d4-7", "time": "17:00–19:00", "title": "對岸夕陽與鄭王廟藍調夜景", "note": "從容卡位拍夕陽、18:15–18:45 藍調（機位 3）與紅招牌巷口（機位 6）。", "spotIds": [3, 6], "done": false },
+        { "id": "d4-8", "time": "19:00–19:30", "title": "返回飯店", "note": "從 Sanam Chai 站搭 MRT 藍線直達回飯店。", "spotIds": [], "done": false },
+        { "id": "d4-9", "time": "20:00–22:00", "title": "Jodd Fairs Ratchada 或改按摩", "note": "搭 MRT 藍線 3 站直達喬德夜市；若當天腿痠可直接改去飯店旁按摩。", "spotIds": [], "done": false }
       ]
     },
     {
@@ -109,8 +106,8 @@
   "foodList": [
     { "id": "f1", "name": "陳億燒肉 / 炸油條", "area": "唐人街 (Day 2)", "note": "當晚主攻唐人街美食", "mapsQuery": "Yaowarat Road Bangkok", "done": false },
     { "id": "f2", "name": "Wattana Panich 老滷牛肉麵", "area": "Ekkamai (Day 3)", "note": "建議點小份留胃，直接叫 Grab/Bolt 至門口", "mapsQuery": "Wattana Panich Bangkok", "done": false },
-    { "id": "f3", "name": "Here Hai 蟹肉炒飯", "area": "Ekkamai (Day 3)", "note": "逛完 Donki 同條路順路吃", "mapsQuery": "Here Hai Bangkok", "done": false },
-    { "id": "f4", "name": "興興海南雞飯", "area": "EMSPHERE 旁 (Day 3)", "note": "16:00 才開攤，可逛完商場後吃", "mapsQuery": "Heng Heng Hainanese Chicken Rice Phrom Phong", "done": false },
+    { "id": "f3", "name": "Here Hai 蟹肉炒飯", "area": "Ekkamai (Day 3)", "note": "10:00 營業，僅收現金", "mapsQuery": "Here Hai Bangkok", "done": false },
+    { "id": "f4", "name": "興興海南雞飯", "area": "EMSPHERE 旁 (Day 4)", "note": "11:00 營業，只收現金；怕熱可直接外帶", "mapsQuery": "Heng Heng Hainanese Chicken Rice Phrom Phong", "done": false },
     { "id": "f5", "name": "Elvis Suki / HAAB / 牛奶小子", "area": "班塔通路 (Day 3)", "note": "牛奶小子建議外帶免排隊", "mapsQuery": "Banthat Thong Road Bangkok", "done": false },
     { "id": "f6", "name": "三燕粥 (Joke Samyan)", "area": "班塔通路 (Day 3)", "note": "20:00 打烊，先買並交代「不要胡椒」", "mapsQuery": "Joke Samyan Bangkok", "done": false },
     { "id": "f7", "name": "泰興利", "area": "Sanam Chai (Day 4)", "note": "週五開到 17:00，炒粿條交代不要辣 (Mai Phet)", "mapsQuery": "Sanam Chai MRT Bangkok", "done": false }
